@@ -1,0 +1,6 @@
+{
+  "name": "My MASCON",
+  "description": "Mobile-friendly MASCON schedule planner with personalized, conflict-free session recommendations and anonymous organizer capacity tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
